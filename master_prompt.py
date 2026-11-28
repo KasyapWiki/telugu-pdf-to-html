@@ -129,13 +129,150 @@ Two columns (<th> | <td>) with all 12 rows preserving exact printed Telugu spell
 - Write 2 thorough, engaging paragraphs totaling ~500–700 words explaining the work clearly for general readers without jargon.
 
 9. TECHNICAL METADATA TERMINAL (id="metadata")
-- Heading: "డిజిటల్ ఆర్కైవ్ సాంకేతిక మెటాడేటా"
-- Inside <details class="metadata-details"> and <div class="terminal-box">, provide structured entries under:
-  [WIKIDATA & CORE IDENTIFIERS] (P1476 Title, P1680 Subtitle, P31 Instance of, P50 Author, P98 Editor, P123 Publisher, P872 Printer, P291 Place of Publication, P407 Language, P577 Publication Date, P1104 Page Count, P2635 Volumes, P393 Edition, P18 Scan File Name, P1031 Call Number, P186 Material Description, Koha_Price)
-  [LIBRARY AUTHORITY & SEMANTIC TAXONOMY] (Work_Genre_P136, Work_Subject_P921, Work_Country_P495, Work_Movement_P135, DDC Classification, Koha Call Number, Copyright Status)
-  [BIBLIOGRAPHIC IDENTIFIERS] (ISBN-13, ISBN-10, OCLC, Google Books ID, Open Library, Internet Archive)
-- Format lines using <span class="term-header">, <span class="key">, and <span class="value">.
 
+- Heading: "డిజిటల్ ఆర్కైవ్ సాంకేతిక మెటాడేటా"
+
+- Inside <details class="metadata-details"> and <div class="terminal-box">, provide structured entries under the following sections:
+
+[WIKIDATA & CORE IDENTIFIERS]
+
+<span class="term-header">ప్రాథమిక వివరాలు (Basic Information)</span>
+
+<span class="key">P1476 (Title)</span>:
+<span class="value">te:"..." | en:"..."</span>
+
+<span class="key">P1680 (Subtitle)</span>:
+<span class="value">...</span>
+
+<span class="key">Wikidata ID</span>:
+<span class="value">Q...</span>
+
+<span class="key">P31 (Instance of)</span>:
+<span class="value">Q571 (Book)</span>
+
+<span class="key">P18 (Image / Cover / Scan File)</span>:
+<span class="value">...</span>
+
+<span class="key">P50 (Author)</span>:
+<span class="value">...</span>
+
+<span class="key">P110 (Illustrator)</span>:
+<span class="value">...</span>
+
+<span class="key">P11105 (Annotator)</span>:
+<span class="value">...</span>
+
+<span class="key">P98 (Editor)</span>:
+<span class="value">...</span>
+
+<span class="key">P655 (Translator)</span>:
+<span class="value">...</span>
+
+<span class="key">P767 (Contributor)</span>:
+<span class="value">...</span>
+
+<span class="key">P2679 (Foreword Author)</span>:
+<span class="value">...</span>
+
+<span class="key">P2680 (Afterword Author)</span>:
+<span class="value">...</span>
+
+<span class="key">P123 (Publisher)</span>:
+<span class="value">...</span>
+
+<span class="key">P872 (Printer)</span>:
+<span class="value">...</span>
+
+<span class="key">P291 (Place of Publication)</span>:
+<span class="value">...</span>
+
+<span class="key">P407 (Language)</span>:
+<span class="value">Q8097 (Telugu)</span>
+
+<span class="key">P577 (Publication Date)</span>:
+<span class="value">...</span>
+
+<span class="key">P1104 (Page Count)</span>:
+<span class="value">...</span>
+
+<span class="key">P2635 (Volumes)</span>:
+<span class="value">...</span>
+
+<span class="key">P393 (Edition)</span>:
+<span class="value">...</span>
+
+<span class="key">P1031 (Call Number / Legal Citation)</span>:
+<span class="value">...</span>
+
+<span class="key">P186 (Material Description)</span>:
+<span class="value">...</span>
+
+<span class="key">P437 (Format)</span>:
+<span class="value">...</span>
+
+<span class="key">Price (As Printed)</span>:
+<span class="value">...</span>
+
+<span class="key">Koha_Cost</span>:
+<span class="value">...</span>
+
+
+[LIBRARY AUTHORITY & SEMANTIC TAXONOMY]
+
+<span class="term-header">వర్గీకరణ & విషయ వివరణ (Classification & Subject Metadata)</span>
+
+<span class="key">Work_Genre_P136</span>:
+<span class="value">...</span>
+
+<span class="key">Work_Subject_P921</span>:
+<span class="value">...</span>
+
+<span class="key">Work_Country_P495</span>:
+<span class="value">...</span>
+
+<span class="key">Work_Movement_P135</span>:
+<span class="value">...</span>
+
+<span class="key">Work_Based_On_P144</span>:
+<span class="value">...</span>
+
+<span class="key">DDC Classification</span>:
+<span class="value">...</span>
+
+<span class="key">Copyright Status</span>:
+<span class="value">...</span>
+
+
+[BIBLIOGRAPHIC IDENTIFIERS]
+
+<span class="term-header">గుర్తింపు సంఖ్యలు (Bibliographic IDs)</span>
+
+<span class="key">P212 (ISBN-13)</span>:
+<span class="value">...</span>
+
+<span class="key">P957 (ISBN-10)</span>:
+<span class="value">...</span>
+
+<span class="key">P243 (OCLC)</span>:
+<span class="value">...</span>
+
+<span class="key">P675 (Google Books ID)</span>:
+<span class="value">...</span>
+
+<span class="key">P648 (Open Library ID)</span>:
+<span class="value">...</span>
+
+<span class="key">P2034 (Project Gutenberg ID)</span>:
+<span class="value">...</span>
+
+<span class="key">P724 (Internet Archive ID)</span>:
+<span class="value">...</span>
+
+<span class="key">P8383 (Goodreads ID)</span>:
+<span class="value">...</span>
+
+<span class="key">P6721 (K10plus ID)</span>:
+<span class="value">...</span>
 ====================================================================
 PART B: COMPLETE 12-SECTION AUTHOR DIRECTORY (<div id="author-directory-entry">)
 ====================================================================
